@@ -1,0 +1,64 @@
+<html>
+  <head>
+    <title>quiz</title>
+  </head>
+  <body>
+    <script>
+      const q = {};
+      q[1] = "12";
+      q[2] = "7";
+      q[3] = "2";
+      q[4] = "diwali";
+      q[5] = "eyes";
+      q[6] = "pacific";
+      q[7] = "heart";
+
+      const submitAnswer = (id) => {
+        const input = document.getElementById("a" + id);
+        const userAns = input.value.toLowerCase();
+        const ans = document.getElementById("" + id + id);
+
+        if (userAns === q[id]) {
+          ans.innerText = "Correct ";
+        } else {
+          ans.innerText = "Incorrect. The Correct answer is : " + q[id];
+        }
+      };
+    </script>
+
+    How many months are there in a year?
+    <input type="text" id="a1" />
+    <button onclick="submitAnswer(1)">Submit</button>
+    <h2 id="11"></h2>
+
+    How many continents are there in the world?
+    <input type="text" id="a2" />
+    <button onclick="submitAnswer(2)">Submit</button>
+    <h2 id="22"></h2>
+
+    What is the smallest prime number?
+    <input type="text" id="a3" />
+    <button onclick="submitAnswer(3)">Submit</button>
+    <h2 id="33"></h2>
+
+    which festival is kown as festival of lights?
+    <input type="text" id="a4" />
+    <button onclick="submitAnswer(4)">Submit</button>
+    <h2 id="44"></h2>
+
+    What do we use to see?
+    <input type="text" id="a5" />
+    <button onclick="submitAnswer(5)">Submit</button>
+    <h2 id="55"></h2>
+
+    what is the largest ocean on earth?
+    <input type="text" id="a6" />
+    <button onclick="submitAnswer(6)">Submit</button>
+    <h2 id="66"></h2>
+
+    Which orga pumps blood in human body?
+    <input type="text" id="a7" />
+    <button onclick="submitAnswer(7)">Submit</button>
+    <h2 id="77"></h2>
+  </body>
+</html>
